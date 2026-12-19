@@ -1,0 +1,6 @@
+allowBuilds:
+  esbuild: true
+  canvas: false
+  react-particles: false
+  react-vertical-timeline-component: false
+  tsparticles-engine: false
